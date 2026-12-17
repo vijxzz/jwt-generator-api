@@ -8,7 +8,7 @@ class Settings(BaseModel):
 
     USER_AGENT: str = "GarenaMSDK/4.0.19P10(I2404 ;Android 15;en;US;)" 
     
-    OAUTH_URL: str = "https://ffmconnect.live.gop.garenanow.com/oauth/guest/token/grant"
+    OAUTH_URL: str = "https://ffmconnect.live.gop.garenanow.com/api/v2/oauth/guest/token:grant"
     MAJOR_LOGIN_URL: str = "https://loginbp.ggblueshark.com/MajorLogin"
     
     CLIENT_SECRET_PAYLOAD: str = (
